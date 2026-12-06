@@ -30,7 +30,7 @@ Enter `-2` in Unit Price: the app shows the validation message "Enter a valid nu
 Enter `-2` in Quantity: the app shows the validation message "Enter a valid number, like '3'".
 
 ## Test log
-See `test_log.md` (normal, boundary and invalid tests).
+See `CA 4-Phase 2(Errors).docx` (normal, boundary and invalid tests).
 
 ## Team members
 Ardhra
