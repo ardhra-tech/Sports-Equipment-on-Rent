@@ -1,6 +1,9 @@
 # Sports-Equipment-on-Rent
 The SIU Dubai Sports Centre rents equipment to students. The system must repeatedly accept rental charges, skip invalid charges, apply an eligible member discount, and decide whether equipment can be released.
 
+#Open in Colab
+[Open in Colab](https://colab.research.google.com/github/ardhra-tech/Sports-Equipment-on-Rent/blob/main/project.ipynb)
+
 ## Libraries
 gradio
 
